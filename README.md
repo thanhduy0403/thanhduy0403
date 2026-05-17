@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Thanh Duy</h1>
-<h3 align="center">🚀 Dev | QA/QC | Business Analyst</h3>
+<h3 align="center">🚀 Dev | QA/QC | BA</h3>
 
 ---
 
